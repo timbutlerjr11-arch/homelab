@@ -15,6 +15,14 @@ A small lab for practicing the IT support, networking and security skills behind
 | --- | --- | --- |
 | 001 | [Security+ homelab base build: Ubuntu Server and Kali Linux in UTM](builds/001-security-plus-base-build/README.md) | Dec 10, 2026 |
 
+## Labs
+
+Hands-on exercises run on my own machines, outside a guided platform. TryHackMe labs are in [cybersecurity-labs](https://github.com/timbutlerjr11-arch/cybersecurity-labs).
+
+| ID | Lab | Category | Date |
+| --- | --- | --- | --- |
+| LAB-004 | [Encryption and Digital Signatures](labs/LAB-004-encryption-and-digital-signatures/README.md) | Cryptography | Dec 11, 2026 |
+
 ## Roadmap
 
 - [x] Virtualization host (UTM) with Ubuntu Server and Kali Linux VMs
@@ -32,6 +40,7 @@ A small lab for practicing the IT support, networking and security skills behind
 
 ```
 builds/    one folder per lab build, each with its own README
+labs/      one folder per hands-on lab, each with its own README
 configs/   sanitized configuration files
 scripts/   automation and parsing scripts
 notes/     troubleshooting logs and lessons learned
