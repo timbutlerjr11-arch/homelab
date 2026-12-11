@@ -2,16 +2,25 @@
 
 A small lab for practicing the IT support, networking and security skills behind my certification work. Each build gets a short write-up: goal, setup, what broke and what I learned.
 
-**Status:** setting up. Nothing below is marked done until the write-up is in this repo.
+**Status:** base build complete. Nothing below is marked done until the write-up is in this repo.
 
 ## Hardware
 
-- Mac mini (lab host)
+- Mac mini, Apple Silicon, 8 GB RAM (lab host, UTM)
 - MacBook (admin workstation)
+
+## Builds
+
+| # | Build | Date |
+| --- | --- | --- |
+| 001 | [Security+ homelab base build: Ubuntu Server and Kali Linux in UTM](builds/001-security-plus-base-build/README.md) | Dec 10, 2026 |
 
 ## Roadmap
 
-- [ ] Virtualization host with a Linux server VM and a Windows VM
+- [x] Virtualization host (UTM) with Ubuntu Server and Kali Linux VMs
+- [ ] Lab network documentation
+- [ ] Clean VM snapshots for rollback
+- [ ] Windows VM
 - [ ] Linux administration: users, permissions, services, SSH hardening
 - [ ] Network basics: subnetting, DNS and DHCP inside the lab network
 - [ ] Packet analysis: Wireshark captures with annotated findings
