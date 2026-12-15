@@ -14,6 +14,7 @@ A small lab for practicing the IT support, networking and security skills behind
 | # | Build | Date |
 | --- | --- | --- |
 | 001 | [Security+ homelab base build: Ubuntu Server and Kali Linux in UTM](builds/001-security-plus-base-build/README.md) | Dec 10, 2026 |
+| 002 | [VM password recovery, SSH, and a first real log import](builds/002-vm-recovery-and-first-log-import/README.md) | Dec 14, 2026 |
 
 ## Labs
 
